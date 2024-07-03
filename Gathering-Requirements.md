@@ -3,6 +3,9 @@ The first step of implementation is gathering the requirements. For this specifi
 ### 1. Image Sensing
 * LiDAR Scanner. 
 * Ultrasonic Sensor/Color Sensor/Ultrasonic Sensor - Still to be decided.
+* 6 D.O.F arm
+* Air Brush tool/end effector
+* Sample images
 
 ### 2. Processing Unit 
 * Microcontroller - for integrating the hardware together.  
