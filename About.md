@@ -21,3 +21,8 @@ Paint the wall using a 6 D.O.F. arm.
 * Allow the user to upload a customized suggestion and scale the image to fit the wall measurement.
 
 * Translate pixels into co-ordinates on the wall to allow the system to paint the wall in different shades and colours to replicate the image. 
+
+### Evaluation Strategy
+
+Evaluation method would be to capture a final image of the painted wall canvas and compare this to the suggested/input image and check if the images are at least 95% identical.
+The system should be able to demonstrate competency to paint a wall in a given time that proves to be time efficient in comparison to wall size scaling (linear).
