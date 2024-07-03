@@ -14,7 +14,7 @@ Create a smart system that analyses the environment and provide art & paint sugg
 Allow user input given the robot suggestions do not meet the requirements. 
 Paint the wall using a 6 D.O.F. arm. 
 
-Objectives
+### Objectives
 
 * Scan different walls of the room, identify the colors of the furniture and the current lighting scheme in the room. Using the current room analysis, provide the optimum images/patterns to decorate the walls from a given dataset of templates stored within the system.
 
