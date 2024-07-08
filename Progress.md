@@ -1,3 +1,5 @@
+
+
 ### 05-07-2024 - Setting up the workspace
 
 Downloaded all the necessary libraries on Parallels Desktop (Virtual Machine - Ubuntu Linux) and successfully created a workspace on visual studio code.
@@ -22,5 +24,6 @@ Also added different colors to each wall. While this is not realistic and might 
 Below is a picture of the world created on Gazebo up to date. 
 
 <img width="1435" alt="Screenshot 2024-07-08 at 22 44 38" src="https://github.com/minaamakary/PaintBot/assets/119237248/d0b63c07-696b-48f4-a3ed-299bd505c112">
+
 
 
