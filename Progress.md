@@ -25,5 +25,5 @@ Below is a picture of the world created on Gazebo up to date.
 
 <img width="1435" alt="Screenshot 2024-07-08 at 22 44 38" src="https://github.com/minaamakary/PaintBot/assets/119237248/d0b63c07-696b-48f4-a3ed-299bd505c112">
 
-
+### 09-07-2024 - Modifying the wall part II - Adding Accessories
 
