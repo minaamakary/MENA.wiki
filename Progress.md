@@ -17,4 +17,10 @@ Downloaded all the necessary research papers, showcasing previous projects that 
 ### 08-07-2024 - Modifying the room (Adding walls)
 
 Modified the room now to have 4 walls and modified the locations of the bench, tv and bed to make the room look more realistic. 
-Also added different colors to each wall. While this is not realistic and might not look very appealing, this would be for testing purposes on one room, to see if the machine learning model suggest templates that appeal for each wall color. 
+Also added different colors to each wall. While this is not realistic and might not look very appealing, this would be for testing purposes on one room, to see if the machine learning model suggest templates that appeal for each wall color.
+
+Below is a picture of the world created on Gazebo up to date. 
+
+<img width="1435" alt="Screenshot 2024-07-08 at 22 44 38" src="https://github.com/minaamakary/PaintBot/assets/119237248/d0b63c07-696b-48f4-a3ed-299bd505c112">
+
+
