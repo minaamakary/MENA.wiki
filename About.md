@@ -1,4 +1,4 @@
-Welcome to the **PaintBot** wiki!
+# Welcome to the **PaintBot** wiki!
 
 This is a blog dedicated to provide a step by step update to the project from start to finish. 
 
