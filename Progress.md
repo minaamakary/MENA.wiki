@@ -27,3 +27,5 @@ Below is a picture of the world created on Gazebo up to date.
 
 ### 09-07-2024 - Modifying the wall part II - Adding Accessories
 
+Added some accessories in the room but there's an issue with positioning that I am trying to solve. 
+
