@@ -10,5 +10,7 @@ To divide this project, we chose to focus on the mapping part of the room, and t
 
 A lot of projects have effectively used 2D LiDAR technology to simulate the room vertically and horizontally. The challenge here arises in the inability of 2D LiDAR to detect measurements vertically. Most of the papers that approached the problem with this solution, mounted the scanner on a base rover that can allow the scanner to move up and down detecting the whole room. 
 
+The work done by [] and [] emphasizes on the above, that there are limitations with the scanning of 2D LiDARs due to its inability to scan accurately when measuring in 3D planes.  
+
 ### Solution
 
