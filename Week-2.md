@@ -2,6 +2,11 @@
 
 Added a 3D LiDAR to the model replacing the 2D Lidar for an effective vertical scan. There seems to be a logical error with the reading. The code is running, the topic is being echoed and displays data but the script doesn't display all the methods in the class created.
 
+Below is the representation of the world with the 3D LiDAR installed and running.
+
+<img width="1368" alt="Screenshot 2024-07-17 at 21 36 45" src="https://github.com/user-attachments/assets/6d8acef7-52a3-43ad-978b-a7d5e965a38e">
+
+
 ### 15-07-2024 - Troubleshooting code
 
 
