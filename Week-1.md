@@ -29,3 +29,6 @@ Below is a picture of the world created on Gazebo up to date.
 
 Added some accessories in the room but there's an issue with positioning that I am trying to solve. 
 
+### 10-07-2024 - Adding 2D LiDAR
+
+Added a 2D LiDAR to the room. Created a script for reading data from the 2D LiDAR but currently not running.
