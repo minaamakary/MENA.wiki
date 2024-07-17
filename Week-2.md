@@ -7,7 +7,7 @@ Below is the representation of the world with the 3D LiDAR installed and running
 <img width="1368" alt="Screenshot 2024-07-17 at 21 36 45" src="https://github.com/user-attachments/assets/6d8acef7-52a3-43ad-978b-a7d5e965a38e">
 
 
-### 15-07-2024 - Troubleshooting code
+### 15-07-2024 - Script Debugging
 
 The code seems to have logical errors. Modified the code instead of a class with methods, removing the class and adding independent functions but getting the same exact result. The code runs, the topic /velodyne_points is subscribed, and when it is echoed in the terminal gives results, but the script doesn't. From debugging it seems to be an issue with the parameters in the function because we are passing (pointcloud2, pointcloud_callback)
 
