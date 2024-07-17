@@ -9,6 +9,7 @@ Below is the representation of the world with the 3D LiDAR installed and running
 
 ### 15-07-2024 - Troubleshooting code
 
+The code seems to have logical errors. Modified the code instead of a class with methods, removing the class and adding independent functions but getting the same exact result. The code runs, the topic /velodyne_points is subscribed, and when it is echoed in the terminal gives results, but the script doesn't. From debugging it seems to be an issue with the parameters in the function because we are passing (pointcloud2, pointcloud_callback)
 
 
 ### 16-07-2024 - Literature Review
@@ -17,6 +18,6 @@ Worked on the literature review, most of the related works tend to use 3D LiDAR 
 
 ### 17-07-2024 - Successful 3D LiDAR Readings
 
-Successfully worked out the issue with the code preventing the reading of data from the 3D LiDAR. Since the topic /velodyne_points is publishing messages of type sensor_msgs/LaserScan, we modified the code to handle LaserScan messages. Also modified the code to discard infinite readings from the LiDAR and converted LaserScan to cartesian co-ordinates. Below is a representation of the code.
+Successfully worked out the issue with the code preventing the reading of data from the 3D LiDAR. Since the topic /velodyne_points is publishing messages of type sensor_msgs/LaserScan, we modified the code to handle LaserScan messages. Also modified the code to discard infinite readings from the LiDAR and converted LaserScan to cartesian co-ordinates. The pointcloud parameter passing through the function was replaced with (LaserScan, laserscan_callback) and the readings are now being displayed. Below is a representation of the result.
 
 ![Gazeboand3DReading](https://github.com/user-attachments/assets/9899fda5-03e5-427c-b815-1ee0906fb10c)
