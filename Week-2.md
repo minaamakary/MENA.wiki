@@ -1,10 +1,14 @@
-### 14th July
+### 14-07-2024 - 
 
-### 15th July
+### 15-07-2024 - Troubleshooting code
 
-### 16th July
 
-### 17th July
+
+### 16-07-2024 - Literature Review
+
+Worked on the literature review, most of the related works tend to use 3D LiDAR for effective scanning, some works focused on using a vertically moving 2D LiDAR but that could lead to some miscalculations and errors. There are works that combined ultransonic sensors and 2D LiDARs to increase accuracy. Most of the work that was done using 3D LiDARs had limitations would computing power and high cost. 
+
+### 17-07-2024 - Successful 3D LiDAR Readings
 
 Successfully worked out the issue with the code preventing the reading of data from the 3D LiDAR. Since the topic /velodyne_points is publishing messages of type sensor_msgs/LaserScan, we modified the code to handle LaserScan messages. Also modified the code to discard infinite readings from the LiDAR and converted LaserScan to cartesian co-ordinates. Below is a representation of the code.
 
