@@ -1,4 +1,6 @@
-### 14-07-2024 - 
+### 14-07-2024 - Adding 3D LiDAR
+
+Added a 3D LiDAR to the model replacing the 2D Lidar for an effective vertical scan. There seems to be a logical error with the reading. The code is running, the topic is being echoed and displays data but the script doesn't display all the methods in the class created.
 
 ### 15-07-2024 - Troubleshooting code
 
