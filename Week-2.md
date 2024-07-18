@@ -21,3 +21,8 @@ Worked on the literature review, most of the related works tend to use 3D LiDAR 
 Successfully worked out the issue with the code preventing the reading of data from the 3D LiDAR. Since the topic /velodyne_points is publishing messages of type sensor_msgs/LaserScan, we modified the code to handle LaserScan messages. Also modified the code to discard infinite readings from the LiDAR and converted LaserScan to cartesian co-ordinates. The pointcloud arguments passing through the function was replaced with (LaserScan, laserscan_callback) and the readings are now being displayed. Below is a representation of the result.
 
 ![Gazeboand3DReading](https://github.com/user-attachments/assets/9899fda5-03e5-427c-b815-1ee0906fb10c)
+
+
+### 18-07-2024 - Added read image script 
+Added a line to the lidar3Dwall_measurement.py to publish the wall dimensions to a node (wall_dimension node). 
+Created a readymade.py script to read an image from the directory and based on the published data on wall dimension node, the script will resize the image to fit the wall. In this testing phase we assume 1 meter = 100 pixels.
