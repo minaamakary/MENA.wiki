@@ -26,3 +26,8 @@ Successfully worked out the issue with the code preventing the reading of data f
 ### 18-07-2024 - Added read image script 
 Added a line to the lidar3Dwall_measurement.py to publish the wall dimensions to a node (wall_dimension node). 
 Created a readymade.py script to read an image from the directory and based on the published data on wall dimension node, the script will resize the image to fit the wall. In this testing phase we assume 1 meter = 100 pixels.
+
+
+### 19-07-2024 - Testing Script
+Testing worked in rescaling an image.
+
