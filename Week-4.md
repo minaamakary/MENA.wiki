@@ -18,7 +18,8 @@ After achieving tele-operation successfully, replaced the LiDAR sensor that is o
 Created a 3D Map of the room
 
 Below is a pcd file that shows a representation of the current room.
-![Image 31-07-2024 at 22 58](https://github.com/user-attachments/assets/456dfa28-6836-4d58-81d6-5343785a51bb)
+
+![Image 31-07-2024 at 22 58](https://github.com/user-attachments/assets/546ad933-f0fb-442d-a28e-6e085ed7ebe2)
 
 
 ### 30-07-2024 - PCD file and next steps (Identifying walls)
