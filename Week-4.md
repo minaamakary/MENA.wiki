@@ -16,9 +16,11 @@ After achieving tele-operation successfully, replaced the LiDAR sensor that is o
 ### 29-07-2024 - Creating a 3D Map
 
 Created a 3D Map of the room
+
+Below is a pcd file that shows a representation of the current room.
 ![Image 31-07-2024 at 22 58](https://github.com/user-attachments/assets/456dfa28-6836-4d58-81d6-5343785a51bb)
 
 
 ### 30-07-2024 - PCD file and next steps (Identifying walls)
 
-The next step would be to identify the number of walls in the room. By detecting corners, and changes in angle, we can identify how many walls are present in the room.
+The next step would be to identify the number of walls in the room. By detecting corners, and changes in angle, we can identify how many walls are present in the room. Some of the limitations that might arise is the objects that could be available in the corners, like a bookshelf for instance, that can be misinterpreted into a wall corner.
