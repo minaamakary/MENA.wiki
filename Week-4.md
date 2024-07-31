@@ -9,7 +9,8 @@ After multiple attempts of creating a robot, to be more convenient and time effi
 
 ![Screen Recording 2024-07-27 at 15 32 04](https://github.com/user-attachments/assets/b92cbff6-220d-46f5-838f-09de7cfa63af)
 
-### 27-07-2024 - VLP-16 LiDAR fitting on Turtlebot
+### 28-07-2024 - VLP-16 LiDAR fitting on Turtlebot
 
 After achieving tele-operation successfully, replaced the LiDAR sensor that is on the turtlebot, with VLP-16 LiDAR sensor which was the one configured earlier. This was achieved by modifying the turtlebot3_burger.gazebo.xacro file and replaced the LiDAR configuration with built in on the turtlebot file. Below is a representation of the turtlebot scanning around the room. The next step would be to create a map of the room. 
 
+### 29-07-2024 - Creating a 3D Map
