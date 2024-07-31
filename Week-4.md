@@ -16,7 +16,7 @@ After achieving tele-operation successfully, replaced the LiDAR sensor that is o
 ### 29-07-2024 - Creating a 3D Map
 
 Created a 3D Map of the room
-![Image 31-07-2024 at 22 58](https://github.com/user-attachments/assets/fb5982f3-f5f9-4fcb-855e-b282f1fdc637)
+![Image 31-07-2024 at 22 58](https://github.com/user-attachments/assets/456dfa28-6836-4d58-81d6-5343785a51bb)
 
 
 ### 30-07-2024 - PCD file and next steps (Identifying walls)
