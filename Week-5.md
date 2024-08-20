@@ -4,10 +4,7 @@ The pcd file shows the room layout but has some noise around the room. This was 
 ### 02-08-2024 - Trying turtlebot3_slam 
 The turtlebot3 slam runs but the launch file is not recognized in rviz. The turtlebot does not move around. Trying to debug the launch file to understand what might be the issue 
 
-### 03-08-2024 - 
-
-### 04-08-2024 - 
-
 
 ### 05-08-2024 - Creating a script for autonomous navigation 
-
+Created turtlebot_automovement.py 
+The file only moves around for a couple of seconds before turning around. This script does not yet recognize walls. 
