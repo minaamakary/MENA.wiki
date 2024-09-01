@@ -3,5 +3,11 @@ After numerous attempts, I realized that navigation using the LiDAR co-ordinates
 
 
 ### 29-08-2024 - Inconsistent readings with /laserscan
-The laser scanner is not giving me the readings which reflect front, left and right sides of the robots. By initial troubleshooting it appears that the configuration of the laser sensor on the robot might not be pointing to the correct direction. We modified the data range for front scan to be 85-105, left scan to be 165-175 and right scan 0-10 and printed out the values to see it finally making sense.
+The laser scanner is not giving me the readings which reflect front, left and right sides of the robots. By initial troubleshooting it appears that the configuration of the laser sensor on the robot might not be pointing to the correct direction. We modified the data range for front scan to be 85-105, left scan to be 165-175 and right scan 0-10 and printed out the values to see it finally making sense. Also the velodyne lidar was causing a confusion to the laser scan sensor in the robot urdf file although they are two separate tags. Once we removed the LiDAR Scanner, the laser scanner works in an acceptable way. Now the robot moves as long as the wall in front is greater than the threshold distance. 
 
+![gazeboo09-01 at 13 14 37](https://github.com/user-attachments/assets/1e576a80-4e48-4637-bbf1-42e667d89299)
+
+
+### 30-08-2024 - Localising Turtlebot
+We subscribed to /model_states to print the orientation and current location with respect to the map as it moves around. 
+![gazeboo09-01 at 13 14 37 2](https://github.com/user-attachments/assets/80ce7e6b-481b-4192-8007-8ecc004e683d)
