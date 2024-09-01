@@ -11,3 +11,9 @@ The laser scanner is not giving me the readings which reflect front, left and ri
 ### 30-08-2024 - Localising Turtlebot
 We subscribed to /model_states to print the orientation and current location with respect to the map as it moves around. 
 ![gazeboo09-01 at 13 14 37 2](https://github.com/user-attachments/assets/80ce7e6b-481b-4192-8007-8ecc004e683d)
+
+
+### 31-08-2024 - Adding LiDAR correctly 
+I tried to find out the correct way of adding the lidar, so I cloned a vlp 16 velodyne 3D LiDAR into my workspace, and imported the description file into my turtlebot3 description file. The LiDAR now is recognized with all its physics aspects, which is a new challenge ...
+
+![simulation_fun](https://github.com/user-attachments/assets/63e4eaf6-5368-4653-91b5-76846fb8b072)
