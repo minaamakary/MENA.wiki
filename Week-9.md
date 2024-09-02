@@ -18,3 +18,8 @@ We subscribed to /model_states to print the orientation and current location wit
 I tried to find out the correct way of adding the lidar, so I cloned a vlp 16 velodyne 3D LiDAR into my workspace, and imported the description file into my turtlebot3 description file. The LiDAR now is recognized with all its physics aspects, which is a new challenge ...
 
 ![simulation_fun](https://github.com/user-attachments/assets/3fd2a7d1-0c8c-45c0-abe6-3dbfb1e71b97)
+
+### 01-09-2024 - Changing to Turtlebot3 Waffle
+We tried using the turtlebot waffle instead of the burger due to its bigger surface area, assuming it will have more stability when we place the LiDAR and a bit more room for placement. 
+
+PICTURE HERE OF TURTLEBOT WAFFLE NAVIGATION--
