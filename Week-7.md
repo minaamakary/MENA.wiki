@@ -1,5 +1,3 @@
-### 11-08-2024 - 
-
 ### 12-08-2024 - Turn 90 degrees function modification
 Modified the turn 90 degrees function with math parameters to make the turn exactly 90 degrees. The function is supposed to turn 90 degrees and stop so that the movement can be smoother, but the robot does not act the intended way instead it rotates and then deviates.
 
