@@ -8,3 +8,10 @@ The turtlebot3 slam runs but the launch file is not recognized in rviz. The turt
 ### 05-08-2024 - Creating a script for autonomous navigation 
 Created turtlebot_automovement.py 
 The file only moves around for a couple of seconds before turning around. This script does not yet recognize walls. 
+
+### 08-08-2024 - Navigation movement
+The robot doesn't move the way it should. Using twist command lines move.linear.z = 0.5 doesn't rotate exactly 90 degrees. 
+
+
+### 10-08-2024 - Turn 90 degrees function
+Decided to create a function just for turning 90 degrees. the function would be called whenever there is a wall less then 0.75 meters, to make the rotation. 
