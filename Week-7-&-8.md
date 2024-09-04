@@ -18,7 +18,6 @@ Reduced the linear speed from 0.5 to 0.1 and the deviation has significantly dec
 Demonstration below:
 IMAGE OF MOVING FORWARD BETTER THAN. BEFORE. 
 
-
-### 21-08-2024 - Corner Limitations
 Limitations with turning at the corners. Corners tend to make the robot stuck and move around continuously in a circular motion.
+
 
