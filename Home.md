@@ -1,10 +1,10 @@
-# Welcome to the **PaintBot** wiki!
+# Welcome to my **Autonomous Navigation and Mapping** wiki!
 
 ### About
 
 This is a blog dedicated to provide a step by step update to the project from start to finish. 
 
-The wiki will consist of multiple pages providing insight while we gather the hardware requirements, software requirements, literature surveys, and so on until we reach the implementation process. 
+The wiki will consist of multiple pages providing step by step insight on how the implementation is done from start to finish, with all the challenges faced and steps taken to overcome those challenges.
 
 
 ### Problem Definition
