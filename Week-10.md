@@ -14,6 +14,3 @@ I created a distance_measurement_node.py which computes the distance from a wall
 ### 15-09-2024 - Mapping the Room 
 
 ![mapping](https://github.com/user-attachments/assets/3458d7a4-ff64-42b9-8aab-e05fef753381)
-
-
-
