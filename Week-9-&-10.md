@@ -41,3 +41,11 @@ I created a distance_measurement_node.py which computes the distance from a wall
 ### 15-09-2024 - Mapping the Room 
 
 ![mapping](https://github.com/user-attachments/assets/3458d7a4-ff64-42b9-8aab-e05fef753381)
+
+
+<img width="715" alt="Screenshot 2024-09-19 at 01 59 35" src="https://github.com/user-attachments/assets/2c244466-a3eb-47c4-ba0a-e30569a7bb8d">
+<img width="715" alt="Screenshot 2024-09-19 at 01 59 35" src="https://github.com/user-attachments/assets/2c244466-a3eb-47c4-ba0a-e30569a7bb8d">
+<img width="715" alt="Screenshot 2024-09-19 at 01 59 35" src="https://github.com/user-attachments/assets/2c244466-a3eb-47c4-ba0a-e30569a7bb8d">
+<img width="715" alt="Screenshot 2024-09-19 at 01 59 35" src="https://github.com/user-attachments/assets/4d959940-6aea-46ec-be62-2ad8a0fc8c5c">
+<img width="715" alt="Screenshot 2024-09-19 at 01 59 35" src="https://github.com/user-attachments/assets/4d959940-6aea-46ec-be62-2ad8a0fc8c5c">
+<img width="715" alt="Screenshot 2024-09-19 at 01 59 35" src="https://github.com/user-attachments/assets/4d959940-6aea-46ec-be62-2ad8a0fc8c5c">
