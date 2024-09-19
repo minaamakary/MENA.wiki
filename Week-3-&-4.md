@@ -25,7 +25,6 @@ Below is a pcd file that shows a representation of the current room.
 
 ![Image 31-07-2024 at 22 58](https://github.com/user-attachments/assets/546ad933-f0fb-442d-a28e-6e085ed7ebe2)
 
-
 ### 30-07-2024 - PCD file and next steps (Identifying walls)
 
 The next step would be to identify the number of walls in the room. By detecting corners, and changes in angle, we can identify how many walls are present in the room. The approach we will use is to search for any sudden changes in the angles to detect a corner. If the angle changes to 20% or more it means this might be a corner to another wall. Some of the limitations that might arise is the objects that could be available in the corners, like a bookshelf for instance, that can be misinterpreted into a wall corner.
