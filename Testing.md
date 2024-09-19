@@ -6,9 +6,11 @@ To undergo a successful testing phase, we created different rooms with different
 * Final representation of the room as a Point Cloud Data file
 
 
-> 1. ### Living Room (Room 1)
+> 1. ### Empty Square Room (Room 1)
 
 > Live Mapping Representation
+
+> ![roomLivingMapping](https://github.com/user-attachments/assets/601f280d-c833-4511-bbf0-8ea878fa9e2b)
 
 
 > Saved mapping file X Gazebo World look
