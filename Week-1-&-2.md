@@ -23,7 +23,7 @@ Also added different colors to each wall. While this is not realistic and might 
 
 Below is a picture of the world created on Gazebo up to date. 
 
-<img width="1435" alt="Screenshot 2024-07-08 at 22 44 38" src="https://github.com/minaamakary/PaintBot/assets/119237248/d0b63c07-696b-48f4-a3ed-299bd505c112">
+<img width="500" alt="Screenshot 2024-07-08 at 22 44 38" src="https://github.com/minaamakary/PaintBot/assets/119237248/d0b63c07-696b-48f4-a3ed-299bd505c112">
 
 ### 09-07-2024 - Modifying the wall part II - Adding Accessories
 
@@ -40,7 +40,7 @@ Added a 3D LiDAR to the model replacing the 2D Lidar for an effective vertical s
 
 Below is the representation of the world with the 3D LiDAR installed and running.
 
-<img width="1368" alt="Screenshot 2024-07-17 at 21 36 45" src="https://github.com/user-attachments/assets/6d8acef7-52a3-43ad-978b-a7d5e965a38e">
+<img width="500" alt="Screenshot 2024-07-17 at 21 36 45" src="https://github.com/user-attachments/assets/6d8acef7-52a3-43ad-978b-a7d5e965a38e">
 
 
 ### 15-07-2024 - Script Debugging
