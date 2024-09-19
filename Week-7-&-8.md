@@ -16,6 +16,7 @@ Tried to debug by introducing a line of code to stop the robot before introducin
 Reduced the linear speed from 0.5 to 0.1 and the deviation has significantly decreased now, we still encounter a level of deviation has significantly decreased now. We still encounter a level of deviation as we go along. The deviation takes time to present itself after the robot has reached more distance. Issue has not been 100% resolved. Robot keeps deviating with a less steep angle hits the wall, and continues moving with a deviation, hitting the wall again but eventually moving in a straight line.
 
 Demonstration below:
+
 ![navigation noLidar](https://github.com/user-attachments/assets/5140d4fe-aa13-4bf6-80be-b459a5f12bf1)
 
 Limitations with turning at the corners. Corners tend to make the robot stuck and move around continuously in a circular motion.
