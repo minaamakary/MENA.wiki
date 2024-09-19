@@ -19,6 +19,4 @@ Demonstration below:
 
 ![navigation noLidar](https://github.com/user-attachments/assets/5140d4fe-aa13-4bf6-80be-b459a5f12bf1)
 
-Limitations with turning at the corners. Corners tend to make the robot stuck and move around continuously in a circular motion.
-
 
