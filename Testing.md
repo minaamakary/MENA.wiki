@@ -1,10 +1,8 @@
-To undergo a successful testing phase, we created different rooms with different shapes and sizes in Gazebo. We then spawned the robot in the world, to observe how effective the navigation would be. For every room, we measured the following:
+To undergo a successful testing phase, we created different rooms with different shapes and sizes in Gazebo. We then spawned the robot in the world, to observe how effective the navigation would be. For every room, we are observing the following:
 
-* Time taken for the robot to complete the room navigation
-* Peak memory usage
 * Representation of the live mapping
 * Final representation of the room as a Point Cloud Data file
-
+* Time taken for the robot to complete the room navigation
 
 ### Empty Square Room (Room 1)
 
@@ -24,12 +22,15 @@ Time taken to complete the room - 15 minutes
 <img width="300" alt="Screenshot 2024-09-21 at 14 41 58" src="https://github.com/user-attachments/assets/286ae1a8-071c-4df7-93f2-216f31fb29f1">
 
 <img width="300" alt="Screenshot 2024-09-21 at 14 42 43" src="https://github.com/user-attachments/assets/addb175a-3e3b-430b-92d3-7a8f77c4b370">
+Time taken to complete the room - 19 minutes 
 
 ### Hexagonal Room (Room 3)
 <img width="300" alt="Screenshot 2024-09-21 at 17 42 55" src="https://github.com/user-attachments/assets/7720084a-68b4-4e62-9480-0bf623872b06">
 
 
 <img width="300" alt="Screenshot 2024-09-21 at 17 43 28" src="https://github.com/user-attachments/assets/2c6b50a4-cafc-4035-a530-a4f7a9d253aa">
+
+Time taken to complete the room - 10 minutes 
 
 
 ### Maze Room A & B(Rooms 4 and 5)
@@ -43,3 +44,4 @@ Time taken to complete the room - 15 minutes
 
 <img width="150" alt="Screenshot 2024-09-21 at 16 20 43" src="https://github.com/user-attachments/assets/4f7f9406-9bd8-471f-8b36-25a0412d71f6">
 
+Time taken to complete the rooms - Above 25 minutes
