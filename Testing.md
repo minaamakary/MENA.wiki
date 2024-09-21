@@ -6,17 +6,40 @@ To undergo a successful testing phase, we created different rooms with different
 * Final representation of the room as a Point Cloud Data file
 
 
-> 1. ### Empty Square Room (Room 1)
+### Empty Square Room (Room 1)
 
-> Live Mapping Representation
+Live Mapping Representation
 
-> ![roomLivingMapping](https://github.com/user-attachments/assets/601f280d-c833-4511-bbf0-8ea878fa9e2b)
+![roomLivingMapping](https://github.com/user-attachments/assets/601f280d-c833-4511-bbf0-8ea878fa9e2b)
 
 
-> Saved mapping file X Gazebo World look
+Saved mapping file X Gazebo World look
 
-> <img width="500" alt="Screenshot 2024-09-19 at 19 10 55" src="https://github.com/user-attachments/assets/e960efff-f116-450b-8752-e8aa63c4cdb3">
+<img width="500" alt="Screenshot 2024-09-19 at 19 10 55" src="https://github.com/user-attachments/assets/e960efff-f116-450b-8752-e8aa63c4cdb3">
 
-> Time taken to complete the room - 15 minutes 
+Time taken to complete the room - 15 minutes 
 
-> Peak Memory Usage - 
+
+### Irregular Room (Room 2)
+<img width="300" alt="Screenshot 2024-09-21 at 14 41 58" src="https://github.com/user-attachments/assets/286ae1a8-071c-4df7-93f2-216f31fb29f1">
+
+<img width="300" alt="Screenshot 2024-09-21 at 14 42 43" src="https://github.com/user-attachments/assets/addb175a-3e3b-430b-92d3-7a8f77c4b370">
+
+### Hexagonal Room (Room 3)
+<img width="300" alt="Screenshot 2024-09-21 at 17 42 55" src="https://github.com/user-attachments/assets/7720084a-68b4-4e62-9480-0bf623872b06">
+
+
+<img width="300" alt="Screenshot 2024-09-21 at 17 43 28" src="https://github.com/user-attachments/assets/2c6b50a4-cafc-4035-a530-a4f7a9d253aa">
+
+
+### Maze Room A & B(Rooms 4 and 5)
+<img width="150" alt="Screenshot 2024-09-21 at 15 44 45" src="https://github.com/user-attachments/assets/d0eb7555-9afa-4691-bceb-85c2f26c2fbb">
+
+<img width="150" alt="Screenshot 2024-09-21 at 16 19 19" src="https://github.com/user-attachments/assets/c59cefa6-bfab-411c-8083-d25982746a6b">
+
+
+<img width="150" alt="Screenshot 2024-09-21 at 15 46 36" src="https://github.com/user-attachments/assets/6ee05e0b-f1f9-4a7f-9df3-4f227282dc84">
+
+
+<img width="150" alt="Screenshot 2024-09-21 at 16 20 43" src="https://github.com/user-attachments/assets/4f7f9406-9bd8-471f-8b36-25a0412d71f6">
+
