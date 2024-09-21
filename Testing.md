@@ -22,6 +22,7 @@ Time taken to complete the room - 15 minutes
 <img width="300" alt="Screenshot 2024-09-21 at 14 41 58" src="https://github.com/user-attachments/assets/286ae1a8-071c-4df7-93f2-216f31fb29f1">
 
 <img width="300" alt="Screenshot 2024-09-21 at 14 42 43" src="https://github.com/user-attachments/assets/addb175a-3e3b-430b-92d3-7a8f77c4b370">
+
 Time taken to complete the room - 19 minutes 
 
 ### Hexagonal Room (Room 3)
