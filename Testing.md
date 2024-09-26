@@ -13,7 +13,9 @@ Live Mapping Representation
 
 Saved mapping file X Gazebo World look
 
-<img width="500" alt="Screenshot 2024-09-19 at 19 10 55" src="https://github.com/user-attachments/assets/e960efff-f116-450b-8752-e8aa63c4cdb3">
+![navigation noLidar](https://github.com/user-attachments/assets/ac51be76-bd02-417b-a082-9fc0b7cfa6d5)
+<img width="500" alt="room1Map" src="https://github.com/user-attachments/assets/b140e5a6-065e-4553-bbd6-261569c14521">
+
 
 Time taken to complete the room - 15 minutes 
 
@@ -25,11 +27,11 @@ Time taken to complete the room - 15 minutes
 
 Time taken to complete the room - 19 minutes 
 
-### Hexagonal Room (Room 3)
+### Octagonal Room (Room 3)
 <img width="300" alt="Screenshot 2024-09-21 at 17 42 55" src="https://github.com/user-attachments/assets/7720084a-68b4-4e62-9480-0bf623872b06">
 
 
-<img width="300" alt="Screenshot 2024-09-21 at 17 43 28" src="https://github.com/user-attachments/assets/2c6b50a4-cafc-4035-a530-a4f7a9d253aa">
+<img width="300" alt="Screenshot 2024-09-26 at 16 19 44" src="https://github.com/user-attachments/assets/268f655f-8715-4993-ad15-7169f5e2b1b9">
 
 Time taken to complete the room - 10 minutes 
 
