@@ -1,4 +1,4 @@
-# Welcome to my **Autonomous Navigation and Mapping** wiki!
+# Welcome to MENA: Mapping Environment and Navigation Wiki!
 
 ### About
 
@@ -8,24 +8,25 @@ The wiki will consist of multiple pages providing step by step insight on how th
 
 
 ### Problem Definition
-Given a wall, canvas dimension as well as an input image, the robot aims to calculate the size of the wall using a LiDAR Scanner and take interior designing to a heightened level by scaling the image to fit the dimensions of the wall optimizing interior design and saving clients' time. The robot will also suggest potential templates/colors to suit the given environment, that environment given the color of furniture, appliances and other aspects of the room scanned.
+This work presents the development of a robot capable of intelligent room sensing, navigation, and 3D mapping using 3D LiDAR technology.
 
 ### Aims
+The first aim of this project is to provide a solution to navigating a given room. This will be achieved by creating a smooth navigation software solution which is capable of traversing along the outline of different rooms using a wall following mechanism. To achieve the first aim, the following objectives will need to be met:
 
-Create a smart system that analyses the environment and provide art & paint suggestion based on the room ambience and color schemes. 
-Allow user input given the robot suggestions do not meet the requirements. 
-Paint the wall using a 6 D.O.F. arm. 
+* Choose a robot with suitable specifications.
+* Implement a wall following algorithm.
+* Test the implementation on different rooms. 
+* Analyse the results of the robot's ability to navigate the different rooms.
 
-### Objectives
+The second aim is to then map this same room, adding to the software solution by producing a live full view 3D map. To achieve the second aim, the following objectives will need to be met:
 
-* Scan different walls of the room, identify the colors of the furniture and the current lighting scheme in the room. Using the current room analysis, provide the optimum images/patterns to decorate the walls from a given dataset of templates stored within the system.
 
-* Allow the user to upload a customized suggestion and scale the image to fit the wall measurement.
-
-* Translate pixels into co-ordinates on the wall to allow the system to paint the wall in different shades and colours to replicate the image. 
+* Add the required sensor for mapping
+* Identify the robot's distance from the wall at any location.
+* Identify the position and orientation of the robot in real-time as it moves.
+* Draw a live 3D map while navigating around and the room.
+* Save the map to a file in a local directory.
 
 ### Evaluation Strategy
 
-Evaluation method would be to capture a final image of the painted wall canvas and compare this to the suggested/input image and check if the images are at least 95% identical.
-The system should be able to demonstrate competency to paint a wall in a given time that proves to be time efficient in comparison to wall size scaling (linear).
-
+We intend to test the robot by spawning it in different Gazebo worlds. The robot should be able to discover the room and give us a live mapping and save an accurate representation file for the room.
