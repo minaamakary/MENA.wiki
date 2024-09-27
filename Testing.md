@@ -49,4 +49,4 @@ Time taken to complete the room - 10 minutes
 
 Time taken to complete the rooms - Above 25 minutes
 
-![mappingDemo](https://github.com/user-attachments/assets/8603235c-fe3d-47d4-9b60-645b5cea207e)
+![mappingDemo](https://github.com/user-attachments/assets/5f402e62-4be2-4e5b-8377-63a70612ff09)
