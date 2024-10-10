@@ -38,6 +38,7 @@ Time taken to complete the room - 5 minutes
 
 ### Irregular Room B (Room 4)
 <img width="300" alt="Screenshot 2024-10-10 at 23 32 08" src="https://github.com/user-attachments/assets/ea08003d-4d1e-4685-bb0a-69b02887eb81">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/d7b6947a-8b25-4974-a260-eba670d8cd18">
 
 
 Time taken to complete the room - 7 minutes 45 seconds
