@@ -17,7 +17,7 @@ Saved mapping file X Gazebo World look
 <img width="500" alt="room1Map" src="https://github.com/user-attachments/assets/b140e5a6-065e-4553-bbd6-261569c14521">
 
 
-Time taken to complete the room - 15 minutes 
+Time taken to complete the room - 6 minutes 38 seconds 
 Room Dimensions 10 X 10 meters
 
 ### Irregular Room (Room 2)
