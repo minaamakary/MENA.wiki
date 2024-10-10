@@ -33,7 +33,7 @@ Time taken to complete the room - 7 minutes
 
 <img width="300" alt="Screenshot 2024-09-26 at 16 19 44" src="https://github.com/user-attachments/assets/268f655f-8715-4993-ad15-7169f5e2b1b9">
 
-Time taken to complete the room - 10 minutes 
+Time taken to complete the room - 5 minutes 
 
 
 ### Maze Room A & B(Rooms 4 and 5)
