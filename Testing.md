@@ -45,7 +45,7 @@ Time taken to complete the room - 7 minutes 45 seconds
 
 
 
-### Maze Room A & B(Rooms 4 and 5)
+### Maze Room A & B(Rooms 5 and 6)
 <img width="150" alt="Screenshot 2024-09-21 at 15 44 45" src="https://github.com/user-attachments/assets/d0eb7555-9afa-4691-bceb-85c2f26c2fbb">
 
 <img width="150" alt="Screenshot 2024-09-21 at 16 19 19" src="https://github.com/user-attachments/assets/c59cefa6-bfab-411c-8083-d25982746a6b">
@@ -56,8 +56,7 @@ Time taken to complete the room - 7 minutes 45 seconds
 
 <img width="150" alt="Screenshot 2024-09-21 at 16 20 43" src="https://github.com/user-attachments/assets/4f7f9406-9bd8-471f-8b36-25a0412d71f6">
 
-Time taken to complete the rooms - Above 25 minutes
+Time taken to complete rooms - Above 15 minutes
 
 ![mappingDemo](https://github.com/user-attachments/assets/5f402e62-4be2-4e5b-8377-63a70612ff09)
-
 
