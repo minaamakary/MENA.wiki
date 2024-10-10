@@ -36,6 +36,13 @@ Time taken to complete the room - 7 minutes
 
 Time taken to complete the room - 5 minutes 
 
+### Irregular Room B (Room 4)
+<img width="300" alt="Screenshot 2024-10-10 at 23 32 08" src="https://github.com/user-attachments/assets/ea08003d-4d1e-4685-bb0a-69b02887eb81">
+
+
+Time taken to complete the room - 
+
+
 
 ### Maze Room A & B(Rooms 4 and 5)
 <img width="150" alt="Screenshot 2024-09-21 at 15 44 45" src="https://github.com/user-attachments/assets/d0eb7555-9afa-4691-bceb-85c2f26c2fbb">
