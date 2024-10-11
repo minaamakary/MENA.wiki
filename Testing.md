@@ -57,10 +57,22 @@ Time taken to complete the room - 7 minutes 45 seconds
 <img width="150" alt="Screenshot 2024-09-21 at 16 20 43" src="https://github.com/user-attachments/assets/4f7f9406-9bd8-471f-8b36-25a0412d71f6">
 
 Time taken to complete rooms - Above 15 minutes
+P.S: Above maze rooms are double size (20 meters).
 
 ![mappingDemo](https://github.com/user-attachments/assets/5f402e62-4be2-4e5b-8377-63a70612ff09)
 
 
 
+***
+
+
 ## Full Demos
+
+https://github.com/user-attachments/assets/faa2e2bb-2ae7-442d-bc59-73e4487756e2
+
+https://github.com/user-attachments/assets/555a6e4d-1cef-43d6-a1af-949c7f7b85bd
+
+https://github.com/user-attachments/assets/9023d47d-4fa6-4377-8576-2d947e8ef78c
+
+https://github.com/user-attachments/assets/8c6dce04-c4b4-45eb-ad3e-88e7616d9cd7
 
